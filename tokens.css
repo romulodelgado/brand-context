@@ -1,0 +1,25 @@
+/* Rômulo Delgado, brand tokens. One file of colors, type and space for every format. */
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&display=swap');
+:root {
+  /* Neutral */
+  --blush: #fbeef2;      /* default background */
+  --paper: #ffffff;      /* cards, text on dark */
+  --plum: #2b1630;       /* all text */
+  --plum-soft: #6a5670;  /* secondary text */
+  --line: #e6cfd8;       /* hairlines */
+  /* Primary */
+  --wall: #d9b0a6;       /* the pink wall: covers, cards, openings */
+  --leaf: #2e3d2c;       /* the green of the plants: bands, closings */
+  /* Secondary */
+  --green: #3f7a57;      /* results and numbers */
+  --blue: #2c6e9e;       /* links, site header */
+  --chair: #3d8fa6;      /* one highlight per piece */
+  --wood: #c49a5c;       /* dividers and frames */
+  /* Type */
+  --display: 'Bricolage Grotesque', 'Arial Narrow', sans-serif; /* weight 800, width 75% for titles */
+  --text: 'Newsreader', Georgia, serif;                         /* body, line height 1.55 */
+  /* Space and shape */
+  --s1: 0.5rem; --s2: 1rem; --s3: 1.5rem; --s4: 2.5rem; --s5: 4rem;
+  --radius: 1rem; --radius-pill: 999px;
+  --measure: 34rem; /* longest line of body text */
+}
