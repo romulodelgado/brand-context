@@ -75,6 +75,10 @@ A model follows the file to the letter. A mistake in the file becomes a mistake 
 
 **Do I need a website?** No. A website makes the first draft faster and gives you a link to share. The file works the same as an attachment.
 
+## License
+
+[MIT](LICENSE). Copy the template, the prompts and the eval and use them for your own brand. `DESIGN.md` describes mine: learn from it, and replace every value with yours.
+
 ## About
 
 I'm Rômulo Delgado, a Head of Marketing based in Barcelona. I build marketing systems and teach marketing engineering to full-stack marketers. Marketing engineering is building marketing systems that one person can run, with AI doing the heavy lifting and your own judgment deciding what goes out.
