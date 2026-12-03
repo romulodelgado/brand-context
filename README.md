@@ -36,6 +36,10 @@ You do not need to code. If you can fill in a form, you can do this.
 
 See a filled example for an invented brand: [`examples/sample-brand.md`](examples/sample-brand.md).
 
+And a real one, published as a page for people: [romulodelgado.com.br/brand.html](https://www.romulodelgado.com.br/brand.html). The same text that an AI reads as a file, laid out for an agency, a freelancer or a colleague to scroll.
+
+![The brand file published as a page](assets/brand-page.png)
+
 ## The prompts
 
 **Prompt 1. First draft from what already exists.**
