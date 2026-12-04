@@ -8,7 +8,7 @@ Your brand lives in three places that disagree: a PDF a designer made two years 
 
 **Not sure what "brand guidelines" are?** The written rules of how a brand looks and sounds: its colours, its type, its voice, the facts it is allowed to state. A plain-language explanation: [Canva Design School: what are brand guidelines](https://www.canva.com/learn/brand-guidelines/).
 
-**The idea.** One source of truth, two readers. The same guidelines live in one plain-text file. Published as a page, people read it: your agency, your freelancer, you. Served as a link, agents read it: any AI, before it writes or designs anything. Neither can drift from the other, because they are the same document.
+**The idea.** One source of truth, two readers. The same guidelines live in one plain-text file. Published as a page, people read it: your agency, your freelancer, you. Served as a link, agents read it: any AI, before it writes or designs anything. Neither can drift from the other, because they are the same document. This is context engineering applied to one file: the brand.
 
 **What you will find here.** A template to fill in, a filled example for an invented brand, a setup questionnaire that asks which formats you actually need, three prompts to write, use and check the file, a 20-point eval, and the one rule to put in your own "read me first": *anything about brand consistency or asset production goes through the brand guidelines first.*
 
